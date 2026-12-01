@@ -1,0 +1,23 @@
+{
+  "name": "Cmby",
+  "identifier": "com.cmby.app.release-source",
+  "apps": [
+    {
+      "name": "Cmby",
+      "bundleIdentifier": "com.cmby.app",
+      "developerName": "CeRu-007",
+      "localizedDescription": "适用于 iPhone 和 iPad 的第三方 Emby 客户端。",
+      "iconURL": "https://raw.githubusercontent.com/xianhengye/cmby-sidestore/main/icon.png",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "date": "2026-11-30T10:11:32Z",
+          "downloadURL": "https://github.com/CeRu-007/Cmby/releases/download/v0.7.0/cmby-ios-v0.7.0_no_sign.ipa",
+          "size": 46542484,
+          "minOSVersion": "15.0",
+          "localizedDescription": "发布说明：https://github.com/CeRu-007/Cmby/releases/tag/v0.7.0"
+        }
+      ]
+    }
+  ]
+}
